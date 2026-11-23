@@ -153,6 +153,8 @@ OCO offers basic monitoring features. You can check anything by writing your own
 
 Please note that your scripts are executed on every agent execution. You have to care about caching by yourself if your script has a long runtime or produces heavy CPU load.
 
+Useful sample check scripts can be found in [service-checks/](service-checks/).
+
 ### Example: Check If A Windows Service Is Running
 ```
 @echo off
